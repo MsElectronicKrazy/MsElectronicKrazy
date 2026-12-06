@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">ElectronicKrazy</title>
+  <desc id="d">Builder of web apps, hosting and AI tools, based in Barbados.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1026"/>
+      <stop offset="0.55" stop-color="#1a1240"/>
+      <stop offset="1" stop-color="#2a0f3d"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3ef0ff"/>
+      <stop offset="0.5" stop-color="#8f7bff"/>
+      <stop offset="1" stop-color="#ff4fd8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff4fd8" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#ff4fd8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+  </defs>
+  <style>
+    .trace{fill:none;stroke:#3ef0ff;stroke-opacity:.35;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    .trace.m{stroke:#ff4fd8}
+    .node{fill:#0b1026;stroke:#3ef0ff;stroke-width:2}
+    .node.m{stroke:#ff4fd8}
+    .pulse{fill:#3ef0ff;animation:p 2.4s ease-in-out infinite}
+    .pulse.m{fill:#ff4fd8;animation-delay:1.2s}
+    .flow{fill:none;stroke:#3ef0ff;stroke-width:2.5;stroke-linecap:round;stroke-dasharray:14 240;animation:f 4s linear infinite}
+    .flow.m{stroke:#ff4fd8;animation-delay:2s}
+    @keyframes p{0%,100%{opacity:.25}50%{opacity:1}}
+    @keyframes f{to{stroke-dashoffset:-254}}
+    @media (prefers-reduced-motion: reduce){.pulse,.flow{animation:none}.flow{display:none}}
+    .name{font:800 76px 'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;letter-spacing:-1px}
+    .tag{font:500 24px 'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;fill:#c9cdf2}
+    .mono{font:500 16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#3ef0ff;fill-opacity:.8}
+  </style>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  <rect width="1200" height="300" fill="url(#glow)"/>
+
+  <!-- circuit traces, right side -->
+  <path id="c1" class="trace" d="M1200 70H1060l-30 30H900"/>
+  <path id="c2" class="trace m" d="M1200 150H1110l-40 40H960l-20-20H860"/>
+  <path id="c3" class="trace" d="M1200 240H1080l-30-30H940"/>
+  <path class="trace m" d="M1030 100v-50h-60"/>
+  <path class="trace" d="M1070 190v60"/>
+  <path class="flow" d="M1200 70H1060l-30 30H900"/>
+  <path class="flow m" d="M1200 150H1110l-40 40H960l-20-20H860"/>
+  <path class="flow" d="M1200 240H1080l-30-30H940" style="animation-delay:1s"/>
+
+  <circle class="node" cx="900" cy="100" r="7"/><circle class="pulse" cx="900" cy="100" r="3"/>
+  <circle class="node m" cx="860" cy="170" r="7"/><circle class="pulse m" cx="860" cy="170" r="3"/>
+  <circle class="node" cx="940" cy="210" r="7"/><circle class="pulse" cx="940" cy="210" r="3"/>
+  <circle class="node m" cx="970" cy="50" r="6"/>
+  <circle class="node" cx="1070" cy="250" r="6"/>
+
+  <!-- chip -->
+  <g transform="translate(990 118)">
+    <rect x="0" y="0" width="64" height="44" rx="6" fill="#140f33" stroke="#8f7bff" stroke-width="2"/>
+    <text x="32" y="28" text-anchor="middle" class="mono" style="font-size:14px;fill:#8f7bff">EK</text>
+  </g>
+
+  <!-- text -->
+  <text x="70" y="104" class="mono">&gt; hello, world_</text>
+  <text x="66" y="182" class="name" fill="url(#txt)">ElectronicKrazy</text>
+  <text x="70" y="230" class="tag">Builder of web apps, hosting &amp; AI tools  ·  Barbados</text>
+</svg>
